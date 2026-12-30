@@ -1,0 +1,5 @@
+# BidWeave
+> Compare supplier quotes with freight, order minimums and pack sizes. Find the cheapest volume ranges and calculate price targets in your browser.
+
+- [Open calculator](https://zm02059801000-spec.github.io/bidweave/)
+- [Node.js CLI, bilingual documentation and CSV examples](https://github.com/zm02059801000-spec/bidweave)
