@@ -1,8 +1,6 @@
-[Open BidWeave in your browser or inquire about a bulk Excel template](https://bidweave-quotes.imaginativegrain512.chatgpt.site/?ref=github)
+[Open the free calculator](https://zm02059801000-spec.github.io/bidweave/) · [Download the offline edition](https://github.com/zm02059801000-spec/bidweave/releases/latest) · [中文说明](中文说明.md)
 
 # BidWeave · Single-SKU quote comparison
-
-[中文说明](中文说明.md)
 
 ![Illustrative comparison of three supplier quotes](card.png)
 
@@ -71,6 +69,12 @@ Include all eight columns in any order. Supply 2–100 quotes in total. Use UTF-
 For each higher quote, BidWeave reports the highest four-decimal unit price or cent-denominated freight charge that would match or beat the best total. Change one term at a time. An `infeasible` result means reducing that term to zero would still leave the quote above the best.
 
 The comparison assumes a constant unit price and flat charges throughout the scan. Normalize units, currency and shipping terms before comparing. Taxes, duties, lead times, quality and tiered discounts require separate review.
+
+## Comparing a parts list?
+
+The optional BidWeave Batch workbook uses Excel formulas to compare 100 items from up to three suppliers, with separate freight and setup per line. [See a six-item illustration](workbook-example.png) or [ask about the US$49 workbook and custom templates](https://bidweave-quotes.imaginativegrain512.chatgpt.site/?ref=github&offer=workbook). An inquiry is free and does not create an order.
+
+For questions about features or availability, [open a public question](https://github.com/zm02059801000-spec/bidweave/issues/new?template=question.md). Keep names, prices, email addresses and supplier files out of public issues.
 
 ## Run the regression tests
 
