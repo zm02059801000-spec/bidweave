@@ -1,0 +1,4 @@
+sku,currency,supplier,unit_price,moq,pack_size,freight,one_time_fee
+BX-25,USD,Atlas,2.40,100,1,100,0
+BX-25,USD,Beacon,1.80,1000,1,500,0
+BX-25,USD,Cobalt,1.50,1500,1,1100,0
